@@ -1,7 +1,7 @@
 The Java to UML transformation is an incremental transformation maintaining
 an UML model based on the structural changes of the Java code. The incrementality
 is achieved by reacting to notifications about changes of the code provided by
-the [JDT Core](https://wiki.eclipse.org/JDT_Core).
+the [JDT Core][jdtcore].
 
 See the current implementation of the JDT-EVM integration [here][implementation]
 
@@ -32,11 +32,11 @@ the change.
 The delta contains references to the **affected JavaElements**, a
 **change type** (ADDED, REMOVED, CHANGED) and **change flags** describing the
 change in more details. For the list of change flags see the corresponding
-[eclipse help page][1].
+[eclipse help page][IJavaElementDelta].
 
 ##Proposed use of EVM
 To use the EVM with the JDT notifications a custom event provider has
-to be implemented (see [example][2]). To implement an event provider the event atom, the
+to be implemented (see [example][eventProviderExample]). To implement an event provider the event atom, the
 event types, the activation states and the activation lifecycle
 have to be defined.
 
@@ -56,9 +56,9 @@ The activation types should also use the usual values of INACTIVE, APPEARED, DIS
 Filters should be implemented and used to define more specific rules. There can be
 filters for the types of the Java elements, their attributes or child elements.
 
-
+  [jdtcore] https://wiki.eclipse.org/JDT_Core "JDT Core wiki page"
   [implementation]:https://github.com/IncQueryLabs/incquery-evm-jdt/tree/master/com.incquerylabs.emdw.jdtevents.experiment "JDT-EVM integration project"
-  [1]:
+  [IJavaElementDelta]:
   http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fjdt%2Fcore%2FIJavaElementDelta.html "IJavaElementDelta reference page"
-  [2]: https://wiki.eclipse.org/EMFIncQuery/DeveloperDocumentation/EventDrivenVM#Roll_your_own_event_provider_for_EVM "custom event provider example"
+  [eventProviderExample]: https://wiki.eclipse.org/EMFIncQuery/DeveloperDocumentation/EventDrivenVM#Roll_your_own_event_provider_for_EVM "custom event provider example"
   
