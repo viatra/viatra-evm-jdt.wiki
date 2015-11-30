@@ -56,7 +56,7 @@ The activation types should also use the usual values of INACTIVE, APPEARED, DIS
 Filters should be implemented and used to define more specific rules. There can be
 filters for the types of the Java elements, their attributes or child elements.
 
-  [jdtcore] https://wiki.eclipse.org/JDT_Core "JDT Core wiki page"
+  [jdtcore]: https://wiki.eclipse.org/JDT_Core "JDT Core wiki page"
   [implementation]:https://github.com/IncQueryLabs/incquery-evm-jdt/tree/master/com.incquerylabs.emdw.jdtevents.experiment "JDT-EVM integration project"
   [IJavaElementDelta]:
   http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fjdt%2Fcore%2FIJavaElementDelta.html "IJavaElementDelta reference page"
