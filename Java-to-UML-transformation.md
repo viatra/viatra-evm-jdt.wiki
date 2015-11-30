@@ -1,8 +1,9 @@
-#Java to UML transformation
 The Java to UML transformation is an incremental transformation maintaining
 an UML model based on the structural changes of the Java code. The incrementality
 is achieved by reacting to notifications about changes of the code provided by
 the [JDT Core](https://wiki.eclipse.org/JDT_Core).
+
+See the current implementation of the JDT-EVM integration [here][implementation]
 
 ##Using the JDT core
 The JDT Core provides the infrastructure of the Eclipse Java IDE. It includes
@@ -56,7 +57,7 @@ Filters should be implemented and used to define more specific rules. There can 
 filters for the types of the Java elements, their attributes or child elements.
 
 
-
+  [implementation]:https://github.com/IncQueryLabs/incquery-evm-jdt/tree/master/com.incquerylabs.emdw.jdtevents.experiment "JDT-EVM integration project"
   [1]:
   http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fjdt%2Fcore%2FIJavaElementDelta.html "IJavaElementDelta reference page"
   [2]: https://wiki.eclipse.org/EMFIncQuery/DeveloperDocumentation/EventDrivenVM#Roll_your_own_event_provider_for_EVM "custom event provider example"
