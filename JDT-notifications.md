@@ -40,3 +40,33 @@ This page collects the delta printouts from the Java Core notifications for diff
 			test[*]: {CHILDREN}
 				B.java[+]: {}
 ```
+
+#### Create new class *C*
+
+```java
+[ModalContext] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
+	test[*]: {CHILDREN}
+		src[*]: {CHILDREN}
+			test[*]: {CHILDREN}
+				C.java[+]: {}
+[ModalContext] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - C.java[*]: {CHILDREN | FINE GRAINED}
+	package test[+]: {}
+	C[+]: {}
+[main] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
+	test[*]: {CHILDREN}
+		src[*]: {CHILDREN}
+			test[*]: {CHILDREN}
+				[Working copy] C.java[*]: {PRIMARY WORKING COPY}
+[org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] C.java[*]: {AST AFFECTED}
+```
+
+#### Rename class *B* to *E*
+
+```java
+[ModalContext] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
+	test[*]: {CHILDREN}
+		src[*]: {CHILDREN}
+			test[*]: {CHILDREN}
+				B.java[-]: {MOVED_TO(E.java [in test [in src [in test]]])}
+				E.java[+]: {MOVED_FROM(B.java [in test [in src [in test]]])}
+```
