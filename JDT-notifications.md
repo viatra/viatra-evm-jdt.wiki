@@ -21,6 +21,17 @@ This page collects the delta printouts from the Java Core notifications for diff
 				B.java[*]: {PRIMARY WORKING COPY}
 ```
 
+#### Save modified file *A*
+
+```java
+[main] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
+	test[*]: {CHILDREN}
+		src[*]: {CHILDREN}
+			test[*]: {CHILDREN}
+				[Working copy] A.java[*]: {PRIMARY RESOURCE}
+[org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] A.java[*]: {AST AFFECTED}
+```
+
 #### Delete closed file *B*
 
 ```java
