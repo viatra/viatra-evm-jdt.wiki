@@ -86,6 +86,15 @@ This page collects the delta printouts from the Java Core notifications for diff
 
 ### File internal modifications
 
+#### Change modifiers of class *E*
+
+```java
+[org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] E.java[*]: {CHILDREN | FINE GRAINED | AST AFFECTED}
+	E[*]: {MODIFIERS CHANGED}
+```
+
+Modifiers include: `public,protected,private,static,final,abstract`
+
 #### Change type of field *c* in class *E*
 
 ```java
@@ -101,4 +110,20 @@ This page collects the delta printouts from the Java Core notifications for diff
 	E[*]: {CHILDREN | FINE GRAINED}
 		cd[+]: {}
 		c[-]: {}
+```
+
+#### Change field *c* to public in class *E*
+
+```java
+[org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] E.java[*]: {CHILDREN | FINE GRAINED | AST AFFECTED}
+	E[*]: {CHILDREN | FINE GRAINED}
+		cd[*]: {MODIFIERS CHANGED}
+```
+
+Modifiers include: `public,protected,private,static,final,abstract`
+
+#### Change initializers of field *c* in class *E*
+
+```java
+[org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] E.java[*]: {CONTENT | FINE GRAINED | AST AFFECTED}
 ```
