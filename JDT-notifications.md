@@ -1,3 +1,5 @@
+This page collects the delta printouts from the Java Core notifications for different operations.
+
 #### Open existing file *B*
 
 ```java
