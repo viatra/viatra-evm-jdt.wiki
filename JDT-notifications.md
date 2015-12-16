@@ -1,5 +1,7 @@
 This page collects the delta printouts from the Java Core notifications for different operations.
 
+### File level modifications
+
 #### Open existing file *B*
 
 ```java
@@ -71,7 +73,7 @@ This page collects the delta printouts from the Java Core notifications for diff
 [org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] C.java[*]: {AST AFFECTED}
 ```
 
-#### Rename class *B* to *E*
+#### Rename file *B* to *E*
 
 ```java
 [ModalContext] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
@@ -80,4 +82,23 @@ This page collects the delta printouts from the Java Core notifications for diff
 			test[*]: {CHILDREN}
 				B.java[-]: {MOVED_TO(E.java [in test [in src [in test]]])}
 				E.java[+]: {MOVED_FROM(B.java [in test [in src [in test]]])}
+```
+
+### File internal modifications
+
+#### Change type of field *c* in class *E*
+
+```java
+[org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] E.java[*]: {CHILDREN | FINE GRAINED | AST AFFECTED}
+	E[*]: {CHILDREN | FINE GRAINED}
+		c[*]: {CONTENT}
+```
+
+#### Rename field *c* to *cd* in class *E*
+
+```java
+[org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] E.java[*]: {CHILDREN | FINE GRAINED | AST AFFECTED}
+	E[*]: {CHILDREN | FINE GRAINED}
+		cd[+]: {}
+		c[-]: {}
 ```
