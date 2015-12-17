@@ -10,6 +10,10 @@ This page collects the delta printouts from the Java Core notifications for diff
 		src[*]: {CHILDREN}
 			test[*]: {CHILDREN}
 				[Working copy] B.java[*]: {PRIMARY WORKING COPY}
+```
+
+When AST is ready:
+```java
 [org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] B.java[*]: {AST AFFECTED}
 ```
 
@@ -31,7 +35,6 @@ This page collects the delta printouts from the Java Core notifications for diff
 		src[*]: {CHILDREN}
 			test[*]: {CHILDREN}
 				[Working copy] A.java[*]: {PRIMARY RESOURCE}
-[org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] A.java[*]: {AST AFFECTED}
 ```
 
 #### Delete closed file *B*
@@ -56,20 +59,33 @@ This page collects the delta printouts from the Java Core notifications for diff
 
 #### Create new class *C*
 
+1. File created:
 ```java
 [ModalContext] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
 	test[*]: {CHILDREN}
 		src[*]: {CHILDREN}
 			test[*]: {CHILDREN}
 				C.java[+]: {}
+```
+
+2. Java model modified:
+```java
 [ModalContext] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - C.java[*]: {CHILDREN | FINE GRAINED}
 	package test[+]: {}
 	C[+]: {}
+```
+
+File is opened in editor:
+```java
 [main] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
 	test[*]: {CHILDREN}
 		src[*]: {CHILDREN}
 			test[*]: {CHILDREN}
 				[Working copy] C.java[*]: {PRIMARY WORKING COPY}
+```
+
+When AST is ready:
+```java
 [org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] C.java[*]: {AST AFFECTED}
 ```
 
