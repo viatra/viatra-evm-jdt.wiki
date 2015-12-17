@@ -60,34 +60,38 @@ When AST is ready:
 #### Create new class *C*
 
 1. File created:
-```java
-[ModalContext] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
+
+  ```java
+  [ModalContext] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
 	test[*]: {CHILDREN}
 		src[*]: {CHILDREN}
 			test[*]: {CHILDREN}
 				C.java[+]: {}
-```
+  ```
 
-2. Java model modified:
-```java
-[ModalContext] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - C.java[*]: {CHILDREN | FINE GRAINED}
+1. Java model modified:
+
+  ```java
+  [ModalContext] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - C.java[*]: {CHILDREN | FINE GRAINED}
 	package test[+]: {}
 	C[+]: {}
-```
+  ```
 
-File is opened in editor:
-```java
-[main] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
+1. File is opened in editor:
+
+  ```java
+  [main] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - Java Model[*]: {CHILDREN}
 	test[*]: {CHILDREN}
 		src[*]: {CHILDREN}
 			test[*]: {CHILDREN}
 				[Working copy] C.java[*]: {PRIMARY WORKING COPY}
-```
+  ```
 
-When AST is ready:
-```java
-[org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] C.java[*]: {AST AFFECTED}
-```
+1. When AST is ready:
+
+  ```java
+  [org.eclipse.jdt.internal.ui.text.JavaReconciler] DEBUG com.incquerylabs.evm.jdt.ui.JavaProjectHandler  - [Working copy] C.java[*]: {AST AFFECTED}
+  ```
 
 #### Rename file *B* to *E*
 
