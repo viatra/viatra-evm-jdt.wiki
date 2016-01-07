@@ -39,7 +39,7 @@
 ## Make changes in the UML model
 
 1. Any changes you make in the UML model will **not** be synchronized back the the Java code by default
-1. Right click on the root `Model` element in the Model Explorer and select `Allow UML-to-Java`
+1. Right click on the root `Model` element in the Model Explorer and select `Switch to UML2Java`
 1. After this, changes in the UML model are synchronized to the Java code, but changes in the Java code are **ignored**
   * You can create new packages, new classes in existing packages and delete existing classes or packages.
   * Limitations:
@@ -47,11 +47,11 @@
 
 ## Switching synchronization directions
 
-1. You can switch back to the Java -> UML direction by right clicking on the root `Model` element in the Model Explorer and select `Allow Java-to-UML`
+1. You can switch back to the Java -> UML direction by right clicking on the root `Model` element in the Model Explorer and select `Switch to Java2UML`
 
 ## Cleaning up
 
 1. Closing the Papyrus editor will stop the transformation and **should not** delete any Java files.
-1. If you run into any issues with multiple synchronizations running on the same model, exceptions flying around or other problems, right click on the root `Model` element and select `Reset synchronization`
+1. If you run into any issues with multiple synchronizations running on the same model, exceptions flying around or other problems, right click on the root `Model` element and select `Reset All Synchronizations`
 1. If all else fails, restart Eclipse to reset all synchronizations.
 1. Deleting the UML model and creating a new, empty one can also help in reaching a consistent state.
