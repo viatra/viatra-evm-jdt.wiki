@@ -2,6 +2,10 @@
 
 *DO NOT IMPORT ANY CODE INTO THE DEMO WORKSPACE THAT IS NOT BACKED UP TO VERSION CONTROL OR TO ANOTHER LOCATION*
 
+## Installation
+
+1. Install with Oomph as described in the [[README|https://github.com/IncQueryLabs/incquery-evm-jdt#readme]]
+
 ## Initial setup
 
 1. Start a runtime workspace
@@ -15,4 +19,39 @@
   * Since the Model Explorer shows the model only when the Papyrus editor is visible, you should move the editor from the central editor area to another part of the workbench (e.g. next to the Outline or Properties)
 1. Right click on the root `Model` element in the Model Explorer and select `Start code synchronization`
   * The transformation will read the source directories in the project and create the package hierarchy and classes in the UML model.
-  * If you start the synchronization on a non-empty model, then the parts that are not also in Java are **not** deleted (the transformation *ensures* that the Java source files are created or updated).
+  * Limitations:
+    * If you start the synchronization on a non-empty model, then the parts that are not also in Java are **not** deleted (the transformation *ensures* that the Java source files are created or updated).
+    * Empty package fragments (packages that do not contain classes directly or in any of their subpackages transitively) are not created in the initial model
+
+## Make changes in Java code
+
+1. Once you have started the synchronization, any changes in the Java code in the same project will be incrementally synchronized to the UML model.
+  * Note that changes made in a Java editor will only appear in the UML model after you save the file.
+  * You can create new packages, delete existing ones, and rename packages or package hierarchies.
+  * You can create new classes, add fields and methods, add method parameters and return types
+  * You can move classes between packages.
+  * Limitations:
+    * External imports are not supported, all fields, parameters and return types should be classes defined in the same project
+      * This also means no generics, collections or built-in Java types (String, int, boolean etc.)
+    * Interfaces are considered as simply classes
+    * Enums are not supported
+
+## Make changes in the UML model
+
+1. Any changes you make in the UML model will **not** be synchronized back the the Java code by default
+1. Right click on the root `Model` element in the Model Explorer and select `Allow UML-to-Java`
+1. After this, changes in the UML model are synchronized to the Java code, but changes in the Java code are **ignored**
+  * You can create new packages, new classes in existing packages and delete existing classes or packages.
+  * Limitations:
+    * Renaming a package that has subpackages may lead to inconsistencies as some renamings may not synchronize correctly
+
+## Switching synchronization directions
+
+1. You can switch back to the Java -> UML direction by right clicking on the root `Model` element in the Model Explorer and select `Allow Java-to-UML`
+
+## Cleaning up
+
+1. Closing the Papyrus editor will stop the transformation and **should not** delete any Java files.
+1. If you run into any issues with multiple synchronizations running on the same model, exceptions flying around or other problems, right click on the root `Model` element and select `Reset synchronization`
+1. If all else fails, restart Eclipse to reset all synchronizations.
+1. Deleting the UML model and creating a new, empty one can also help in reaching a consistent state.
