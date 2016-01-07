@@ -47,7 +47,7 @@
 
 ## Switching synchronization directions
 
-1. You can switch back to the Java -> UML direction by right clicking on the root `Model` element in the Model Explorer and select `Switch to Java2UML`
+1. You can switch back to the Java to UML direction by right clicking on the root `Model` element in the Model Explorer and select `Switch to Java2UML`
 
 ## Cleaning up
 
