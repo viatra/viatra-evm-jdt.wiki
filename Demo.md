@@ -52,6 +52,6 @@
 ## Cleaning up
 
 1. Closing the Papyrus editor will stop the transformation and **should not** delete any Java files.
-1. If you run into any issues with multiple synchronizations running on the same model, exceptions flying around or other problems, right click on the root `Model` element and select `Reset All Synchronizations`
+1. If you run into any issues with multiple synchronizations running on the same model, exceptions flying around or other problems, click on `Reset All Synchronizations` (red icon) in the Model Explorer toolbar.
 1. If all else fails, restart Eclipse to reset all synchronizations.
 1. Deleting the UML model and creating a new, empty one can also help in reaching a consistent state.
