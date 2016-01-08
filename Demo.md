@@ -9,7 +9,7 @@
 ## Initial setup
 
 1. Start a runtime workspace
-1. Create a new Java Project or import the provided sample (TODO add link in repository)
+1. Create a new Java Project or import the [provided sample](https://github.com/IncQueryLabs/incquery-evm-jdt/tree/master/examples/com.incquerylabs.evm.jdt.examples.synch) (select Copy to workspace).
   * Once again, you should run the transformation on your existing code only if it is a copy and not the single original (in any case, you should use version control even if you don't play with this tool)!
 1. Create a new UML model in the same project
 
