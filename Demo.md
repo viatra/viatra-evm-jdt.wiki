@@ -28,7 +28,7 @@
 1. Once you have started the synchronization, any changes in the Java code in the same project will be incrementally synchronized to the UML model.
   * Note that changes made in a Java editor will only appear in the UML model after you save the file.
   * You can create new packages, delete existing ones, and rename packages or package hierarchies.
-  * You can create new classes, add fields and methods, add method parameters and return types
+  * You can create new classes in existing packages, add fields and methods, add method parameters and return types
   * You can move classes between packages.
   * Limitations:
     * External imports are not supported, all fields, parameters and return types should be classes defined in the same project
