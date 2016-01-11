@@ -1,9 +1,11 @@
 | Feature               |                          | Java to UML        | UML to Java        |
 |-----------------------|--------------------------|--------------------|--------------------|
-| **Packages**          |                          | :white_check_mark: | :white_check_mark: |
+| **Batch transformation** |                       | :white_check_mark: | :x:                |
+| **Incremental transformation** |                 | :white_check_mark: | :white_check_mark: |
+| **Packages**          |                          | :warning:          | :warning:          |
 |                       | Create                   | :white_check_mark: | :white_check_mark: |
-|                       | Move                     | :white_check_mark: | :white_check_mark: |
-|                       | Rename                   | :white_check_mark: | :white_check_mark: |
+|                       | Move                     | :white_check_mark: | :warning:          |
+|                       | Rename                   | :warning:          | :warning:          |
 | **Classes**           |                          | :warning:          | :warning:          |
 |                       | Create                   | :white_check_mark: | :white_check_mark: |
 |                       | Move                     | :white_check_mark: | :warning:          |
