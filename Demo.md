@@ -30,10 +30,10 @@
   * You can create new packages, delete existing ones, and rename packages or package hierarchies.
   * You can create new classes in existing packages, add fields and methods, add method parameters and return types
   * You can move classes between packages.
+  * Built-in types (int, boolean) and java.lang.String are supported as types of fields, method parameters and return types.
   * Limitations:
-    * External imports are not supported, all fields, parameters and return types should be classes defined in the same project
-      * This also means no generics, collections or built-in Java types (String, int, boolean etc.)
-    * Interfaces are considered as simply classes
+    * External imports are not supported, all fields, parameters and return types should be classes defined in the same project.
+      * This also means no generics, collections
     * Enums are not supported
 
 ## Make changes in the UML model
