@@ -19,7 +19,7 @@
   * Since the Model Explorer shows the model only when the Papyrus editor is visible, you should move the editor from the central editor area to another part of the workbench (e.g. next to the Outline or Properties)
 1. Right click on the root `Model` element in the Model Explorer and select `Start code synchronization`
   * The transformation will read the source directories in the project and create the package hierarchy and classes in the UML model.
-  * Limitations:
+  * Limitations (see details on [[Feature support|Feature-support]]):
     * If you start the synchronization on a non-empty model, then the parts that are not also in Java are **not** deleted (the transformation *ensures* that the Java source files are created or updated).
     * Empty package fragments (packages that do not contain classes directly or in any of their subpackages transitively) are not created in the initial model
 
@@ -31,7 +31,7 @@
   * You can create new classes in existing packages, add fields and methods, add method parameters and return types
   * You can move classes between packages.
   * Built-in types (int, boolean) and java.lang.String are supported as types of fields, method parameters and return types.
-  * Limitations:
+  * Limitations (see details on [[Feature support|Feature-support]]):
     * External imports are not supported, all fields, parameters and return types should be classes defined in the same project.
       * This also means no generics, collections
     * Enums are not supported
@@ -42,7 +42,7 @@
 1. Right click on the root `Model` element in the Model Explorer and select `Switch to UML2Java`
 1. After this, changes in the UML model are synchronized to the Java code, but changes in the Java code are **ignored**
   * You can create new packages, new classes in existing packages and delete existing classes or packages.
-  * Limitations:
+  * Limitations (see details on [[Feature support|Feature-support]]):
     * Renaming a package that has subpackages may lead to inconsistencies as some renamings may not synchronize correctly
 
 ## Switching synchronization directions
