@@ -20,13 +20,11 @@
 |                       | Inheritance              | :white_check_mark: | :x:                |
 | **Fields**            |                          | :white_check_mark: | :warning:          |
 |                       | Create                   | :white_check_mark: | :white_check_mark: |
-|                       | Move                     | :white_check_mark: | :x:                |
 |                       | Rename                   | :white_check_mark: | :x:                |
 |                       | Visibility               | :white_check_mark: | :x:                |
 |                       | Multiplicity             | :white_check_mark: | :x:                |
 | **Methods**           |                          | :white_check_mark: | :x:                |
 |                       | Create                   | :white_check_mark: | :x:                |
-|                       | Move                     | :white_check_mark: | :x:                |
 |                       | Rename                   | :white_check_mark: | :x:                |
 |                       | Return types             | :white_check_mark: | :x:                |
 |                       | Parameters               | :white_check_mark: | :x:                |
